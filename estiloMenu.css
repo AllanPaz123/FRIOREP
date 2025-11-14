@@ -1,0 +1,53 @@
+.navbar{
+    background-color: #232F3E;
+    color: #232F3E;
+
+}
+.offcanvas {
+  background-color: #222 !important; /* Fondo oscuro */
+  color: white; /* Texto blanco */
+}
+
+/* Color blanco para los enlaces dentro del offcanvas */
+.offcanvas .nav-link {
+  color: white !important;
+  font-size: 18px; /* Tamaño del texto */
+}
+
+/* Cambiar color al pasar el mouse */
+.offcanvas .nav-link:hover {
+  background-color: #444; /* Un gris más claro al pasar el mouse */
+}
+
+/* Línea blanca debajo de cada enlace */
+.offcanvas .nav-item {
+  border-bottom: 1px solid white;
+  padding-bottom: 5px; /* Espacio entre el texto y la línea */
+  margin-bottom: 5px; /* Espacio entre enlaces */
+}
+
+/* Quitar la línea del último elemento */
+.offcanvas .nav-item:last-child {
+  border-bottom: none;
+}
+/* Hace que la "X" (botón de cierre) sea blanca */
+.btn-close {
+    filter: invert(1); /* Invierte el color (hace que pase de negro a blanco) */
+}
+
+.carousel-inner img {
+    max-height: 800px; /* Ajusta la altura según necesites */
+    
+    padding: 20px 20px;
+  
+  }
+  @media screen and (max-width:1286px) {
+    
+    .carousel-inner img {
+        max-height: 600px; /* Ajusta la altura según necesites */
+        object-fit: cover; /* Mantiene la proporción y recorta si es necesario */
+        padding: 20px 20px;
+      
+      }
+    
+}

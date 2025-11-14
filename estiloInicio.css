@@ -1,0 +1,453 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+/*@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');*/
+/*font-family: "Bebas Neue", serif;*/
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    text-transform: none;
+
+}
+
+body{
+    
+    font-family: "Poppins", serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #1f1f1f;
+    /*background: url('https://soluserhn.com/wp-content/uploads/2022/08/Fondo.jpg') no-repeat center center fixed;*/
+    background-size: cover;
+           
+}
+/*
+.container{
+  max-width: 1200px;
+  margin: auto;
+  
+  }
+*/
+/*
+.header{
+    background-image: url(imagenes/aire-acondicionado.jpg);
+    background-position: center top;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+}
+*/
+.banner {
+    position: relative;
+    background-image: url('imagenes/fondo.jpg'); /* URL de la imagen de fondo */
+    height: 700px;
+    background-size: cover; /* Ajustar tamaño de la imagen */
+    background-position: center; /* Posición de la imagen */
+    background-attachment: fixed;
+    color: #fff; /* Color del texto */
+    padding: 100px; /* Espaciado interno */
+    text-align: center; /* Alineación del texto */
+    display: flex; /* secciona cada titulo boton o cosa que haya en el baner */
+    flex-direction: column;
+    gap: 50px;
+    z-index: 0;
+}
+.banner img{
+    width: 230px; 
+    height: 200px; 
+}
+
+.banner::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3); /* Color negro con 30% de opacidad */
+    z-index: -1;
+}
+
+.banner h1, .banner h2 {
+    
+    margin: 0; /* Eliminar margen predeterminado */
+    font-size: 30px; /* Tamaño del texto */
+    color: white;
+    font-family: "Poppins", serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5); /* Agregar sombra al texto */
+    
+}
+
+
+
+.banner h2 {
+    font-size: 22px; /* Tamaño del texto */
+    /*font-family: "Poppins", serif;*/
+    
+}
+
+.banner a {
+    padding: 10px 20px; /* Espaciado interno */
+    font-size: 16px; /* Tamaño del texto */
+    text-decoration: none;  
+    background-color: #0018b3; /* Color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    
+    cursor: pointer; /* Cursor al pasar el mouse */
+    transition: background-color 0.3s ease; /* Transición suave */
+    width: fit-content; /* con este logre dejar el cuadro del boton fiteado con el texto */
+    align-self: center; /* Centre el boton*/
+}
+.banner a:hover {
+    text-decoration: none;
+    background-color: #1931d1;
+    
+    color: #ffffff;
+}
+
+
+
+@media screen and (max-width:991px) {
+    .banner {
+        position: relative;
+        background-image: url('imagenes/fondo.jpg'); /* URL de la imagen de fondo */
+        background-size: cover; /* Ajustar tamaño de la imagen */
+        background-position: center;
+        height: 650px;
+        background-attachment: scroll;
+        color: #fff; /* Color del texto */
+        padding: 20px; /* Espaciado interno */
+        text-align: center; /* Alineación del texto */
+        display: flex; /* Secciona cada título, botón o elemento en el banner */
+        flex-direction: column;
+        gap: 30px;
+        z-index: 0;
+    }
+    .banner img{
+        margin-top: 50px;
+        width: 200px; 
+        height: 200px; 
+    }
+
+    .banner::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.3); /* Color negro con 30% de opacidad */
+        z-index: -1;
+    }
+
+    .banner h1 {
+        
+        font-size: 24px;
+        color: white;
+        z-index: 1; /* Asegura que el texto esté por encima de la capa opaca */
+    }
+
+    .banner h2 {
+        font-size: 17px;
+        padding: 20px;
+        color: white;
+        z-index: 1;
+       
+    }
+
+}
+
+.conte1{
+  background-color: #212529;
+}
+
+.conte2{
+  background-color: #222425;
+}
+.company-description2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+            background: #222425;
+            /*background: rgba(72, 213, 79, 0.9);*/
+            margin: 2rem auto;
+            padding: 2rem;
+            margin-left: 40px;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                      
+
+  }
+
+  .company-description2 p{
+    text-align: justify;           
+ }  
+ 
+  .company-description2 div {
+    flex: 2; /* El texto ocupa el 66% del espacio */
+    padding: 30px;
+  }
+  
+  .company-description2 img {
+    max-width: 100%; /* La imagen ocupa el 33% del espacio */
+    height: 300px;
+    padding: 10px;
+  }
+
+  .company-description2 video {
+    flex: 1; /* Ocupa el 33% del espacio */
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 35px;
+    /*border-radius: 8px;*/
+  }
+    
+
+  .company-description2 h1 { 
+    color: #ffffff;
+    
+}
+
+.company-description2 p{
+  color: #afafaf;
+
+    
+}
+
+.company-description2 a {
+    
+    color: #344be4;
+    text-decoration: none;  
+}
+
+  @media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+    .company-description2 {
+      flex-direction: column;
+      margin-left: 0;
+      padding: 0;
+        
+     }  
+     
+
+     .company-description2 h1{
+        text-align: center;           
+     }  
+     
+     .company-description2 p{
+        text-align: justify; 
+                  
+     }  
+
+     .company-description2 img {
+       max-width: 90%;
+        height: 320px;
+        align-items: center;
+        margin-bottom: 30px;
+     }  
+     
+     .company-description2 video {
+      max-width: 85%;
+       /*height: 360px;*/
+       align-items: center;
+    }  
+    
+     
+
+   }
+
+ 
+
+
+.company-description {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+            background: #212529;
+            /*background: rgba(72, 213, 79, 0.9);*/
+            margin: 2rem auto;
+            padding: 2rem;
+            max-width: 1200px;
+            border-radius: 8px; 
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                    
+ 
+        }
+  
+
+  .company-description div {
+    flex: 2; /* El texto ocupa el 66% del espacio */
+    padding: 30px;
+  }
+  .company-description p{
+    text-align: justify; 
+    
+          
+ }  
+ .company-description h1{
+    text-align: center;           
+ }  
+  
+  .company-description img {
+    max-width: 100%; /* La imagen ocupa el 33% del espacio */
+    height: 300px;
+    padding: 10px;
+  }
+
+  .company-description video {
+    flex: 1; /* Ocupa el 33% del espacio */
+    max-width: 100%;
+    height: 400px;
+    object-fit: cover;
+    /*border-radius: 8px;*/
+  }
+
+  @media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+    .company-description {
+       
+      flex-direction: column;
+      padding: 0;
+        
+     } 
+     
+     .company-description p{
+        text-align: justify;           
+     }  
+
+     .company-description h1{
+        text-align: center;           
+     }  
+    
+     .company-description img {
+       max-width: 90%;
+        height: 320px;
+        align-items: center;
+     }  
+
+     .company-description video {
+      margin-top: 35px;
+      max-width: 90%;
+      max-height: 450px;
+       
+       align-items: center;
+    } 
+     
+
+   }
+
+.company-description h1 { 
+    color: #ffffff;
+    
+}
+
+.company-description p{
+  color: #afafaf;
+
+}
+/*div mayor hacerlo sticky*/
+.company-description a {
+    padding: 10px 20px; /* Espaciado interno */
+    font-size: 16px; /* Tamaño del texto */
+    text-decoration: none;  
+    background-color: #0018b3; /* Color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    cursor: pointer; /* Cursor al pasar el mouse */
+    transition: background-color 0.3s ease; /* Transición suave */
+    width: fit-content; /* con este logre dejar el cuadro del boton fiteado con el texto */
+    align-self: center; /* Centre el boton*/
+}
+.company-description a:hover {
+    text-decoration: none;
+    background-color: #1931d1;
+    color: #ffffff;
+}
+
+.company-description3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+            background: #222425;
+            /*background: rgba(72, 213, 79, 0.9);*/
+            margin: 2rem auto;
+            margin-left: 40px;
+            padding: 2rem;
+            max-width: 1200px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .company-description3 p{
+    text-align: justify;           
+ }  
+ .company-description3 h1{
+    text-align: center;           
+ }  
+  
+
+  .company-description3 div {
+    flex: 2; /* El texto ocupa el 66% del espacio */
+    padding: 30px;
+  }
+  
+  .company-description3 img {
+    max-width: 100%; /* La imagen ocupa el 33% del espacio */
+    height: 300px;
+    padding: 10px;
+  }
+
+  @media (max-width: 1019px) { /* Ajusta el ancho según tus necesidades */
+    .company-description3 {
+       margin-left: 0;
+      flex-direction: column;
+      padding: 0;
+     }  
+     .company-description3 p{
+       text-align: justify;
+       margin-bottom: 30px;
+      }  
+      .company-description3 h1{
+        text-align: center;           
+     }  
+     .company-description3 img {
+       max-width: 100%;
+        height: 360px;
+        margin-bottom: 10px;
+        align-items: center;
+     }  
+     
+
+   }
+
+  .company-description3 h1 { 
+    color: #ffffff;
+    
+}
+
+.company-description3 p{
+  color: #afafaf;
+
+}
+
+.company-description3 a {
+    padding: 10px 20px; /* Espaciado interno */
+    font-size: 16px; /* Tamaño del texto */
+    text-decoration: none;  
+    background-color: #0018b3; /* Color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    cursor: pointer; /* Cursor al pasar el mouse */
+    transition: background-color 0.3s ease; /* Transición suave */
+    width: fit-content; /* con este logre dejar el cuadro del boton fiteado con el texto */
+    align-self: center; /* Centre el boton*/
+    
+}
+.company-description3 a:hover {
+    text-decoration: none;
+    background-color: #1931d1;
+    color: #ffffff;
+}
